@@ -49,31 +49,110 @@ Each role has access to specific features and dashboards designed for their need
 - **APIs**: OpenWeatherMap, OpenStreetMap
 - **Optimization**: Custom algorithms for VRP and multi-objective optimization
 
-## Getting Started
+## Quick Start
 
-For detailed instructions on using the ASCASPAI platform, please refer to the following documentation:
+### Option 1: Automated Installation
+```bash
+# Clone repository
+git clone <repository-url>
+cd ascaspai
 
+# Run automated installer
+chmod +x install.sh
+./install.sh
+
+# Configure API keys
+cp .env.example .env
+# Edit .env with your API keys
+
+# Start application
+source venv/bin/activate
+streamlit run app.py --server.port 5000
+```
+
+### Option 2: Docker Deployment
+```bash
+# Quick setup
+chmod +x docker-start.sh
+./docker-start.sh setup
+
+# Edit .env file with API keys
+# Start services
+./docker-start.sh start
+```
+
+### Option 3: Production Docker
+```bash
+# Full production stack with nginx, postgres, redis
+./docker-start.sh start production
+```
+
+## Self-Hosting
+
+For complete deployment instructions, see the [Self-Hosting Guide](./ASCASPAI_Self_Hosting_Guide.md) which covers:
+
+- System requirements and installation methods
+- Environment configuration and API setup
+- Database configuration (SQLite/PostgreSQL)
+- Production deployment with Docker and nginx
+- Security considerations and SSL setup
+- Monitoring, backup, and maintenance strategies
+
+## API Keys Required
+
+To access all features, obtain API keys from:
+
+1. **OpenWeatherMap** (Free tier available)
+   - Visit: https://openweathermap.org/api
+   - Required for weather data integration
+
+2. **OpenAI** (Paid service)
+   - Visit: https://platform.openai.com/
+   - Required for AI-powered predictions
+
+3. **Anthropic** (Paid service)
+   - Visit: https://console.anthropic.com/
+   - Required for advanced AI features
+
+Add these to your `.env` file after copying from `.env.example`.
+
+## Documentation
+
+- [Self-Hosting Guide](ASCASPAI_Self_Hosting_Guide.md) - Complete deployment instructions
 - [User Guide](ASCASPAI_User_Guide.md) - Comprehensive guide to all features
 - [Quick Start Guide](ASCASPAI_Quick_Start_Guide.md) - Essential information to get started
 - [Technical Architecture](ASCASPAI_Technical_Architecture.md) - System design and components
-- [Knowledge Sharing Platform Guide](Knowledge_Sharing_Platform_Guide.md) - Specialized guide for the collaborative platform
+- [Knowledge Sharing Platform Guide](Knowledge_Sharing_Platform_Guide.md) - Collaborative platform guide
 
-## Development
+## Access Application
 
-This project is developed using Python 3.11+ and Streamlit framework. The application is structured into modular components for maintainability and scalability.
+Once running, access ASCASPAI at:
+- **Development**: http://localhost:5000
+- **Production**: https://your-domain.com
 
-### Setup and Installation
+Default credentials for testing:
+- **Username**: admin
+- **Password**: admin
+- **Role**: Super Admin
 
-1. Clone the repository
-2. Install dependencies:
-   ```
-   pip install -r requirements.txt
-   ```
-3. Configure environment variables for API keys
-4. Run the application:
-   ```
-   streamlit run app.py
-   ```
+## Docker Management
+
+```bash
+# View status
+./docker-start.sh status
+
+# View logs
+./docker-start.sh logs
+
+# Update services
+./docker-start.sh update
+
+# Create backup
+./docker-start.sh backup
+
+# Stop services
+./docker-start.sh stop
+```
 
 ### Project Structure
 
