@@ -1,0 +1,110 @@
+{
+  "Clay": {
+    "water_retention": "High",
+    "nutrient_retention": "High",
+    "drainage": "Poor",
+    "aeration": "Poor",
+    "workability": "Difficult",
+    "warming_rate": "Slow",
+    "ph_range": [5.5, 7.5],
+    "organic_matter": "Medium",
+    "suitable_crops": ["Rice", "Wheat", "Cotton"],
+    "characteristics": "Clay soils have small particles that stick together when wet, forming a sticky, dense material. They hold water and nutrients well but drain poorly.",
+    "management_tips": [
+      "Add organic matter to improve drainage and workability",
+      "Avoid working when too wet or too dry",
+      "Consider raised beds for better drainage",
+      "Add gypsum to improve structure"
+    ]
+  },
+  "Silt": {
+    "water_retention": "Medium",
+    "nutrient_retention": "Medium",
+    "drainage": "Medium",
+    "aeration": "Medium",
+    "workability": "Good",
+    "warming_rate": "Medium",
+    "ph_range": [6.0, 7.0],
+    "organic_matter": "Medium",
+    "suitable_crops": ["Vegetables", "Fruit trees", "Rice"],
+    "characteristics": "Silt soils have medium-sized particles that create a smooth texture. They retain moisture and nutrients well while providing adequate drainage.",
+    "management_tips": [
+      "Add organic matter to improve structure",
+      "Minimize tillage to prevent compaction",
+      "Use cover crops to prevent erosion",
+      "Monitor drainage during heavy rainfall"
+    ]
+  },
+  "Sandy": {
+    "water_retention": "Low",
+    "nutrient_retention": "Low",
+    "drainage": "Excellent",
+    "aeration": "Excellent",
+    "workability": "Easy",
+    "warming_rate": "Fast",
+    "ph_range": [5.5, 7.0],
+    "organic_matter": "Low",
+    "suitable_crops": ["Potato", "Carrot", "Radish"],
+    "characteristics": "Sandy soils have large particles that allow water to pass through quickly. They warm up fast in spring but don't hold water or nutrients well.",
+    "management_tips": [
+      "Add organic matter to improve water and nutrient retention",
+      "Use mulch to reduce evaporation",
+      "Consider drip irrigation for efficient water use",
+      "Apply fertilizers in smaller, more frequent applications"
+    ]
+  },
+  "Peaty": {
+    "water_retention": "High",
+    "nutrient_retention": "Low",
+    "drainage": "Poor",
+    "aeration": "Poor",
+    "workability": "Medium",
+    "warming_rate": "Slow",
+    "ph_range": [3.5, 5.5],
+    "organic_matter": "Very High",
+    "suitable_crops": ["Vegetables", "Fruit trees", "Root crops"],
+    "characteristics": "Peaty soils are high in organic matter and hold water well. They are typically acidic and low in nutrients despite the high organic content.",
+    "management_tips": [
+      "Add lime to correct acidity",
+      "Improve drainage where necessary",
+      "Add balanced fertilizers to provide nutrients",
+      "Avoid over-drainage which can cause peat to dry out irreversibly"
+    ]
+  },
+  "Chalky": {
+    "water_retention": "Low",
+    "nutrient_retention": "Low",
+    "drainage": "Good",
+    "aeration": "Good",
+    "workability": "Medium",
+    "warming_rate": "Medium",
+    "ph_range": [7.0, 8.5],
+    "organic_matter": "Low",
+    "suitable_crops": ["Wheat", "Barley", "Some vegetables"],
+    "characteristics": "Chalky soils are alkaline and often shallow with stones. They drain freely but can suffer from nutrient deficiencies due to high pH.",
+    "management_tips": [
+      "Choose plants that tolerate alkaline conditions",
+      "Add organic matter to improve water retention",
+      "Use acidifying fertilizers when appropriate",
+      "Monitor for nutrient deficiencies, especially iron"
+    ]
+  },
+  "Loamy": {
+    "water_retention": "Medium",
+    "nutrient_retention": "High",
+    "drainage": "Good",
+    "aeration": "Good",
+    "workability": "Excellent",
+    "warming_rate": "Medium",
+    "ph_range": [6.0, 7.0],
+    "organic_matter": "Medium to High",
+    "suitable_crops": ["Most crops"],
+    "characteristics": "Loamy soils are a balanced mixture of sand, silt, and clay particles. They offer good drainage while retaining adequate moisture and nutrients.",
+    "management_tips": [
+      "Maintain organic matter through regular additions of compost",
+      "Practice crop rotation to maintain soil health",
+      "Use cover crops during fallow periods",
+      "Minimal tillage to preserve soil structure"
+    ]
+  }
+}

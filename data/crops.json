@@ -1,0 +1,92 @@
+{
+  "Rice": {
+    "optimal_temperature": [21, 37],
+    "water_requirement": "High",
+    "growth_period_days": [100, 150],
+    "soil_preference": ["Clay", "Loamy"],
+    "nutrient_requirements": {
+      "nitrogen": "High",
+      "phosphorus": "Medium",
+      "potassium": "Medium"
+    },
+    "pest_susceptibility": ["Stem borers", "Rice blast", "Brown plant hopper"],
+    "disease_susceptibility": ["Bacterial leaf blight", "Sheath blight", "Tungro virus"],
+    "varieties": ["Basmati", "Jasmine", "Long grain", "Medium grain", "Short grain"],
+    "common_regions": ["Northern Province", "Eastern Province", "North Central Province", "Southern Province", "Western Province"]
+  },
+  "Wheat": {
+    "optimal_temperature": [15, 24],
+    "water_requirement": "Medium",
+    "growth_period_days": [110, 130],
+    "soil_preference": ["Loamy", "Clay"],
+    "nutrient_requirements": {
+      "nitrogen": "Medium",
+      "phosphorus": "Medium",
+      "potassium": "Low"
+    },
+    "pest_susceptibility": ["Aphids", "Stem fly", "Termites"],
+    "disease_susceptibility": ["Rust", "Powdery mildew", "Smut"],
+    "varieties": ["Durum", "Common wheat", "Club", "Spelt"],
+    "common_regions": ["Central Province", "Uva Province", "North Western Province", "North Central Province", "Eastern Province"]
+  },
+  "Corn": {
+    "optimal_temperature": [18, 32],
+    "water_requirement": "Medium",
+    "growth_period_days": [90, 120],
+    "soil_preference": ["Loamy", "Sandy Loam"],
+    "nutrient_requirements": {
+      "nitrogen": "High",
+      "phosphorus": "Medium",
+      "potassium": "Medium"
+    },
+    "pest_susceptibility": ["Stem borer", "Armyworm", "Corn earworm"],
+    "disease_susceptibility": ["Rust", "Leaf blight", "Ear rot"],
+    "varieties": ["Sweet corn", "Dent corn", "Flint corn", "Popcorn"],
+    "common_regions": ["Southern Province", "Western Province", "Sabaragamuwa Province", "North Western Province", "Eastern Province"]
+  },
+  "Potato": {
+    "optimal_temperature": [15, 20],
+    "water_requirement": "Medium",
+    "growth_period_days": [70, 120],
+    "soil_preference": ["Loamy", "Sandy"],
+    "nutrient_requirements": {
+      "nitrogen": "Medium",
+      "phosphorus": "High",
+      "potassium": "High"
+    },
+    "pest_susceptibility": ["Colorado potato beetle", "Potato tuber moth", "Aphids"],
+    "disease_susceptibility": ["Late blight", "Early blight", "Scab"],
+    "varieties": ["Kufri Jyoti", "Kufri Pukhraj", "Kufri Bahar", "Kufri Surya"],
+    "common_regions": ["Central Province", "Uva Province", "Sabaragamuwa Province", "Northern Province", "North Central Province"]
+  },
+  "Tomato": {
+    "optimal_temperature": [20, 30],
+    "water_requirement": "Medium",
+    "growth_period_days": [90, 150],
+    "soil_preference": ["Loamy", "Sandy Loam"],
+    "nutrient_requirements": {
+      "nitrogen": "Medium",
+      "phosphorus": "High",
+      "potassium": "High"
+    },
+    "pest_susceptibility": ["Tomato hornworm", "Whiteflies", "Fruit worm"],
+    "disease_susceptibility": ["Early blight", "Late blight", "Bacterial wilt"],
+    "varieties": ["Roma", "Cherry", "Beefsteak", "Hybrid"],
+    "common_regions": ["Western Province", "Southern Province", "Eastern Province", "North Western Province", "Sabaragamuwa Province"]
+  },
+  "Cotton": {
+    "optimal_temperature": [25, 35],
+    "water_requirement": "Medium",
+    "growth_period_days": [150, 180],
+    "soil_preference": ["Loamy", "Sandy"],
+    "nutrient_requirements": {
+      "nitrogen": "High",
+      "phosphorus": "Medium",
+      "potassium": "High"
+    },
+    "pest_susceptibility": ["Bollworm", "Pink bollworm", "Whitefly"],
+    "disease_susceptibility": ["Wilt", "Leaf spot", "Root rot"],
+    "varieties": ["Gossypium hirsutum", "Gossypium barbadense", "Gossypium arboreum"],
+    "common_regions": ["Northern Province", "Eastern Province", "North Western Province", "North Central Province", "Uva Province"]
+  }
+}
